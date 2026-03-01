@@ -1,0 +1,136 @@
+{
+  "fainting": {
+    "keywords": ["faint", "fainted", "fainting", "unconscious", "passed out", "collapse", "collapsed"],
+    "type": "fainting",
+    "calming_message": "I'm here with you. Stay calm, we'll handle this together.",
+    "steps": [
+      "Check if the person is breathing",
+      "Lay them flat on their back",
+      "Raise their legs about 12 inches above heart level",
+      "Loosen any tight clothing around neck and waist",
+      "If not breathing, call 911 immediately and start CPR",
+      "If they vomit, turn them on their side",
+      "Stay with them until they fully recover or help arrives"
+    ]
+  },
+  "bleeding": {
+    "keywords": ["bleeding", "blood", "cut", "wound", "hemorrhage", "hemorrhaging"],
+    "type": "bleeding",
+    "calming_message": "You're doing great. Take a deep breath, I'll guide you through this.",
+    "steps": [
+      "Call 911 if bleeding is severe or won't stop",
+      "Wash your hands if possible",
+      "Apply direct pressure to the wound with a clean cloth",
+      "Keep pressure on for at least 10 minutes without checking",
+      "If blood soaks through, add more cloth on top - don't remove the first one",
+      "Raise the injured area above the heart if possible",
+      "Once bleeding stops, clean the wound and apply a bandage",
+      "Watch for signs of shock: pale skin, rapid breathing, weakness"
+    ]
+  },
+  "fire": {
+    "keywords": ["fire", "burning", "smoke", "flames", "burn"],
+    "type": "fire",
+    "calming_message": "Don't panic. I'm here to help you get to safety.",
+    "steps": [
+      "Call 911 immediately",
+      "Get everyone out of the building - do not stop for belongings",
+      "Stay low to the ground if there's smoke",
+      "Feel doors before opening - if hot, find another exit",
+      "Close doors behind you as you escape",
+      "Meet at your predetermined safe meeting place",
+      "Never go back inside a burning building",
+      "If your clothes catch fire: STOP, DROP, and ROLL"
+    ]
+  },
+  "choking": {
+    "keywords": ["choking", "choke", "can't breathe", "cannot breathe", "swallowed"],
+    "type": "choking",
+    "calming_message": "Stay calm, you can do this. I'll walk you through it step by step.",
+    "steps": [
+      "Ask 'Are you choking?' - if they can't speak, they need help",
+      "Call 911 or have someone else call",
+      "Stand behind the person and wrap your arms around their waist",
+      "Make a fist with one hand just above their navel",
+      "Grasp your fist with the other hand",
+      "Give quick, upward thrusts to the abdomen",
+      "Repeat until object is dislodged or person becomes unconscious",
+      "If unconscious, lower them to ground and begin CPR"
+    ]
+  },
+  "chest_pain": {
+    "keywords": ["chest pain", "heart attack", "heart", "cardiac", "chest hurts", "crushing"],
+    "type": "chest_pain",
+    "calming_message": "I'm here with you. Help is on the way. Stay with me.",
+    "steps": [
+      "Call 911 immediately - this could be a heart attack",
+      "Have the person sit down and stay calm",
+      "Loosen any tight clothing",
+      "Ask if they take any heart medication (like nitroglycerin)",
+      "If they have aspirin and are not allergic, have them chew one",
+      "Monitor their breathing and pulse",
+      "Be prepared to perform CPR if they become unconscious",
+      "Do not drive them to the hospital yourself - wait for ambulance"
+    ]
+  },
+  "seizure": {
+    "keywords": ["seizure", "seizing", "convulsing", "shaking", "epilepsy"],
+    "type": "seizure",
+    "calming_message": "You're doing great. I'll guide you through helping them safely.",
+    "steps": [
+      "Stay calm and note the time the seizure started",
+      "Clear the area of hard or sharp objects",
+      "Place something soft under their head",
+      "Turn them on their side to help with breathing",
+      "Do NOT put anything in their mouth",
+      "Do NOT try to hold them down or stop their movements",
+      "Time the seizure - call 911 if it lasts more than 5 minutes",
+      "Stay with them until they are fully conscious and aware"
+    ]
+  },
+  "poisoning": {
+    "keywords": ["poison", "poisoned", "overdose", "swallowed", "toxic", "ingested"],
+    "type": "poisoning",
+    "calming_message": "Don't panic. I'm here to help. Let's handle this together.",
+    "steps": [
+      "Call Poison Control immediately: 1-800-222-1222",
+      "Have the poison container or substance nearby when you call",
+      "Do NOT make the person vomit unless told to by poison control",
+      "If the person is unconscious, having seizures, or not breathing, call 911",
+      "Follow poison control's instructions exactly",
+      "Save any vomit for medical personnel to examine",
+      "If poison is on skin or eyes, rinse with water for 15-20 minutes",
+      "Stay on the line with poison control until help arrives"
+    ]
+  },
+  "allergic_reaction": {
+    "keywords": ["allergic", "allergy", "anaphylaxis", "swelling", "hives", "epipen"],
+    "type": "allergic_reaction",
+    "calming_message": "I'm with you. Stay calm and breathe. We'll get through this.",
+    "steps": [
+      "Call 911 if there are signs of severe reaction (anaphylaxis)",
+      "Signs: difficulty breathing, swelling of throat/tongue, dizziness",
+      "If person has an EpiPen, help them use it immediately",
+      "Inject into outer thigh, hold for 10 seconds",
+      "Have them lie down with legs elevated",
+      "Loosen tight clothing",
+      "Do NOT give them anything to drink",
+      "A second dose may be needed after 5-15 minutes if no improvement"
+    ]
+  },
+  "general": {
+    "keywords": ["help", "emergency", "urgent", "scared", "panic"],
+    "type": "general",
+    "calming_message": "I'm here with you. Take a breath. You're not alone.",
+    "steps": [
+      "Take a deep breath - you're doing the right thing by seeking help",
+      "If life-threatening, call 911 immediately",
+      "Stay as calm as possible",
+      "Find a safe location if you're in danger",
+      "If someone is injured, do not move them unless absolutely necessary",
+      "Keep the person comfortable and reassured",
+      "Wait for emergency services to arrive",
+      "Follow any instructions given by 911 dispatcher"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "minor_burn": {
+    "keywords": ["burn", "burned", "burning skin", "scalded", "hot water", "minor burn"],
+    "explanation": "I'm here with you. For minor burns (first-degree burns with redness but no blisters), you can treat them safely at home. Let's take care of this together.",
+    "steps": [
+      "Cool the burn under cool (not cold) running water for 10-20 minutes",
+      "Remove any jewelry or tight clothing before the area swells",
+      "Apply aloe vera gel or burn cream gently",
+      "Cover with a sterile, non-stick bandage",
+      "Take over-the-counter pain relief if needed",
+      "Keep the burn clean and covered until healed"
+    ],
+    "warning": "Seek medical help if the burn is larger than 3 inches, on face/hands/joints, or shows signs of infection."
+  },
+  "headache": {
+    "keywords": ["headache", "head hurts", "migraine", "head pain"],
+    "explanation": "I understand headaches can be really uncomfortable. You're doing the right thing by seeking help. Headaches are common and usually not serious. Here's how to find relief.",
+    "steps": [
+      "Rest in a quiet, dark room",
+      "Drink plenty of water - dehydration often causes headaches",
+      "Apply a cold or warm compress to your head or neck",
+      "Take over-the-counter pain relief (ibuprofen or acetaminophen)",
+      "Try gentle neck stretches or massage",
+      "Avoid screens and bright lights for a while"
+    ],
+    "warning": "See a doctor if headache is sudden and severe, or accompanied by fever, stiff neck, confusion, or vision changes."
+  },
+  "stress": {
+    "keywords": ["stressed", "stress", "overwhelmed", "anxious", "anxiety", "worried"],
+    "explanation": "I'm here with you. Feeling stressed is completely normal, and you're not alone in this. There are healthy, proven ways to manage it. Let's work through this together.",
+    "steps": [
+      "Take 5 deep breaths - in through nose, out through mouth",
+      "Go for a 10-minute walk outside",
+      "Write down what's bothering you",
+      "Talk to someone you trust",
+      "Do one small, manageable task",
+      "Practice saying 'no' to additional commitments"
+    ],
+    "warning": "If stress is affecting your daily life or sleep, consider talking to a mental health professional."
+  },
+  "sleep": {
+    "keywords": ["sleep", "insomnia", "can't sleep", "trouble sleeping", "tired"],
+    "explanation": "I understand how frustrating sleep problems can be. You deserve good rest. Good sleep hygiene can really help you fall asleep faster and sleep better.",
+    "steps": [
+      "Keep a consistent sleep schedule - same time every night",
+      "Avoid screens 1 hour before bed",
+      "Keep your bedroom cool, dark, and quiet",
+      "Try reading or gentle stretching before bed",
+      "Avoid caffeine after 2 PM",
+      "If awake for 20+ minutes, get up and do a calm activity"
+    ],
+    "warning": "Persistent sleep problems may indicate a sleep disorder - consult a doctor if this continues."
+  },
+  "cold_flu": {
+    "keywords": ["cold", "flu", "runny nose", "cough", "sore throat", "sneezing"],
+    "explanation": "I'm sorry you're not feeling well. Take care of yourself - you're doing great by resting and seeking advice. Most colds and flu resolve on their own with rest and home care.",
+    "steps": [
+      "Get plenty of rest - your body needs energy to fight infection",
+      "Drink lots of fluids - water, tea, soup",
+      "Gargle warm salt water for sore throat",
+      "Use a humidifier or breathe steam from hot water",
+      "Take over-the-counter cold medicine if needed",
+      "Wash hands frequently to avoid spreading germs"
+    ],
+    "warning": "See a doctor if fever lasts more than 3 days, or you have difficulty breathing or chest pain."
+  },
+  "back_pain": {
+    "keywords": ["back pain", "backache", "lower back", "back hurts"],
+    "explanation": "I understand back pain can be really limiting. You're doing the right thing by addressing it. Most back pain improves with self-care and staying gently active.",
+    "steps": [
+      "Apply ice for first 48 hours, then heat",
+      "Keep moving - gentle activity is better than bed rest",
+      "Try over-the-counter anti-inflammatory medication",
+      "Practice good posture when sitting and standing",
+      "Do gentle stretches for your back",
+      "Sleep on your side with a pillow between knees"
+    ],
+    "warning": "Seek immediate care if back pain follows an injury, or includes numbness, weakness, or bowel/bladder problems."
+  },
+  "upset_stomach": {
+    "keywords": ["stomach", "nausea", "upset stomach", "stomachache", "indigestion"],
+    "explanation": "I'm here with you. An upset stomach is uncomfortable, but it usually resolves on its own within a day or two. Let's help you feel better.",
+    "steps": [
+      "Sip clear fluids slowly - water, ginger tea, or clear broth",
+      "Avoid solid foods until nausea passes",
+      "When ready, try bland foods: bananas, rice, applesauce, toast",
+      "Avoid spicy, fatty, or dairy foods",
+      "Rest and let your stomach settle",
+      "Consider over-the-counter antacids if needed"
+    ],
+    "warning": "See a doctor if vomiting lasts more than 24 hours, or you see blood, have severe pain, or signs of dehydration."
+  },
+  "productivity": {
+    "keywords": ["productive", "focus", "concentrate", "procrastination", "work", "study"],
+    "explanation": "You're doing great by working on your focus! Staying productive is about working with your brain, not against it. Here are some proven strategies.",
+    "steps": [
+      "Break tasks into 25-minute focused sessions (Pomodoro)",
+      "Remove distractions - phone away, close unnecessary tabs",
+      "Start with the hardest task when your energy is highest",
+      "Take real breaks - stand up, stretch, look away from screen",
+      "Write a clear to-do list with 3 priority items",
+      "Celebrate completing tasks, even small ones"
+    ],
+    "warning": "If you consistently struggle to focus, consider talking to a doctor about attention disorders."
+  },
+  "general_help": {
+    "keywords": ["help", "advice", "what should i do", "need guidance"],
+    "explanation": "I'm here with you. Let's work through this together, step by step. You're doing great by reaching out for help.",
+    "steps": [
+      "Take a moment to clearly define what you need help with",
+      "Break the problem into smaller, manageable parts",
+      "Consider what resources or people could help",
+      "Start with the easiest or most important part first",
+      "Give yourself permission to ask for help",
+      "Remember: progress over perfection"
+    ],
+    "warning": "For specific medical, legal, or financial issues, always consult a qualified professional."
+  }
+}
